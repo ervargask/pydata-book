@@ -1,8 +1,8 @@
-# Ofertas publicadas en los últimos 7 días (≤ 7 días al 24-dic-2026)
+# Ofertas publicadas en los últimos 7 días (≤ 7 días al 25-dic-2026)
 **Fuente:** LinkedIn Jobs, `postedWithinDays=7`, 5 búsquedas ordenadas por fecha (corrida automática diaria, 08:13 hora de Chile).
-**Anterior:** `2026-12-23-ofertas-ultimos-7-dias.md` · **Archivo fijo:** `ultimos-7-dias.md`
+**Anterior:** `2026-12-24-ofertas-ultimos-7-dias.md` · **Archivo fijo:** `ultimos-7-dias.md`
 
-> LinkedIn cuenta como "nuevo" un aviso republicado. Nada fue postulado ni enviado.
+> LinkedIn cuenta como "nuevo" un aviso republicado. Nada fue postulado ni enviado. Día feriado: hubo pocas publicaciones nuevas.
 
 ---
 
@@ -10,24 +10,38 @@
 
 | Cargo | Empresa | Ubicación | Fit | Link |
 |---|---|---|---|---|
-| **Subgerente de Data, Cliente e IA** (Easy Apply) | Empresa confidencial | Providencia híbrido | **86** | [4503598983](https://www.linkedin.com/jobs/view/4503598983) |
-| **Data & AI Governance SR – AI & Cloud Infrastructure** | Naranja X | Buenos Aires / Córdoba híbrido | **84** | [BA](https://www.linkedin.com/jobs/view/4504606370) · [Córdoba](https://www.linkedin.com/jobs/view/4504496812) |
-| **Privacy Manager** | Sezzle | São Paulo remoto | **80** | [4487949579](https://www.linkedin.com/jobs/view/4487949579) |
-| Global DSO Integrated Data Enablement – Assistant Director | EY GDS | Buenos Aires | 78 | [4503136310](https://www.linkedin.com/jobs/view/4503136310) |
-| Technology Governance and Assurance Analyst | HCLTech | Lima remoto | 70 | [4506107091](https://www.linkedin.com/jobs/view/4506107091) |
-| Senior AI‑Native Consultant | TC1 Labs | Colombia remoto | 66 | [4504021504](https://www.linkedin.com/jobs/view/4504021504) |
-| Ingeniero de Gobierno de Datos y Analítica (Easy Apply) | AGUNSA | Las Condes presencial | 62 | [4505941538](https://www.linkedin.com/jobs/view/4505941538) |
-| AI Program Manager / Enterprise AI Systems Lead | Coforge | CDMX híbrido | 60 | [4504305973](https://www.linkedin.com/jobs/view/4504305973) |
-| Docente IA Ética y Social | Duoc UC | Concepción, diurno | — | [4496748536](https://www.linkedin.com/jobs/view/4496748536) |
-| Docente Adjunto(a) Ing. Civil en Computación | U. de O'Higgins | Rancagua | — | [4503837405](https://www.linkedin.com/jobs/view/4503837405) |
-| Experto en Dirección Estratégica e IA (relator) | Liderazgo Capacitación & Eventos | Ecuador remoto | — | [4505999693](https://www.linkedin.com/jobs/view/4505999693) |
+| **Senior AI‑Native Consultant** (aviso para Chile) | TC1 Labs | Chile remoto | **72** | [4504009917](https://www.linkedin.com/jobs/view/4504009917) |
+| Non‑Financial Risk Management Senior Lead Analyst | Citi | Heredia, Costa Rica híbrido | 68 | [4503316070](https://www.linkedin.com/jobs/view/4503316070) |
+| Especialista en Administración y Gobierno de Plataformas de Datos | XpertGroup | Medellín remoto | 64 | [4506189819](https://www.linkedin.com/jobs/view/4506189819) |
+| Analista Corporativo Gobernanza, Riesgos y Compliance | DVC Constructora | Las Condes | 60 | [4503866468](https://www.linkedin.com/jobs/view/4503866468) |
+| Especialista de Gobierno y Protección de Datos | FACES Microfinanzas | Loja, Ecuador (presencial) | 60 | [4503534531](https://www.linkedin.com/jobs/view/4503534531) |
+| Especialista de Gobierno y Cumplimiento de Seguridad de la Información | BancoSol | Bolivia (presencial) | 58 | [4506361043](https://www.linkedin.com/jobs/view/4506361043) |
+| Program Manager (AI Platform) (Easy Apply) | Genpact | São Paulo remoto | 55 | [4500746472](https://www.linkedin.com/jobs/view/4500746472) |
+| Docente presencial: IA Agéntica y Claude Code (Easy Apply) | datapath | Guatemala (presencial) | — | [4505427046](https://www.linkedin.com/jobs/view/4505427046) |
+| Docente BPM Aplicado | Duoc UC | La Florida, diurno | — | [4494409330](https://www.linkedin.com/jobs/view/4494409330) |
 
-**IDs nuevos (mismo aviso republicado):** Sapindex AI Governance Specialist, ahora también para Argentina ([4504354799](https://www.linkedin.com/jobs/view/4504354799)); BairesDev Compliance Analyst Costa Rica/Brasil.
-**Reaparecen:** EY Senior Manager Gen AI & Data ([4493841241](https://www.linkedin.com/jobs/view/4493841241)), Sapindex Perú, Alignerr Biotech.
+**IDs nuevos del mismo aviso:**
+- Sapindex AI Governance Specialist, ahora también para Colombia ([4504379475](https://www.linkedin.com/jobs/view/4504379475)).
+- Keppri Arquitecto de Datos Data Mesh ([4505226253](https://www.linkedin.com/jobs/view/4505226253)).
+- Alignerr Hospital Health Data Governance Lead, ahora para Brasil ([4504549645](https://www.linkedin.com/jobs/view/4504549645)).
 
-**Descartadas hoy:** Ripley / Banco Ripley Ingeniero de Datos (técnico), Santander Brasil Data Management Spec III (presencial SP), Duoc Cloud Native II y Nivelación de Matemáticas, Kodland, Senai, Innova Schools (colegios / programación), Salesforce Senior Instructor (producto), Telered Coordinador IA (presencial Panamá).
+**Reaparecen:**
+- FullStack Chief Data Officer – Data & AI Governance ([4488079335](https://www.linkedin.com/jobs/view/4488079335)).
+- Barros & Errázuriz Abogado Data Privacy ([4504085178](https://www.linkedin.com/jobs/view/4504085178), perfil abogado).
 
-**Ya no aparecen hoy en el top 50:** FullStack Chief Data Officer ([4488079335](https://www.linkedin.com/jobs/view/4488079335)), Cortexperts ([4503562911](https://www.linkedin.com/jobs/view/4503562911)), Payku CISO ([4503997172](https://www.linkedin.com/jobs/view/4503997172)), Barros & Errázuriz, COPEC Blue Express. Revisa el link si te interesaba.
+**Descartadas hoy:**
+- Práctica Falabella Data Governance (nuevo ID).
+- Pyramid Data Architect, Robots & Pencils Staff Data Engineer, BancoSol Seguridad de Aplicaciones con IA (roles técnicos).
+- SONDA Asesor Jurídico (perfil abogado).
+- SII Group Analista de Cumplimiento, Analista de Compliance confidencial (junior).
+- Kodland (Minecraft / Python), LCI analítica para moda, Senai / Senac / UNINASSAU (presencial Brasil).
+
+**Ya no aparecen hoy en el top 50:**
+- Epson Brasil, Capgemini México, Binance (en LATAM sigue).
+- HCLTech Technology Governance (4506107091).
+- FOURSYS IA GRC (4503705311 / 4503701443).
+- Liderazgo Capacitación (4505999693).
+- Revisa el link si te interesaba.
 
 ---
 
@@ -35,7 +49,7 @@
 
 | # | Cargo | Empresa | Ubicación | Fit | Link |
 |---|---|---|---|---|---|
-| 1 | **AI Governance Specialist – Cumplimiento, Riesgo y Gobierno de IA** | Sapindex | **Remoto LATAM y Europa, publicado para Chile** (también avisos [Perú](https://www.linkedin.com/jobs/view/4504374739) y 🆕 [Argentina](https://www.linkedin.com/jobs/view/4504354799)) | **94** | [4504378551](https://www.linkedin.com/jobs/view/4504378551) |
+| 1 | **AI Governance Specialist – Cumplimiento, Riesgo y Gobierno de IA** | Sapindex | **Remoto LATAM y Europa, publicado para Chile** (también avisos [Perú](https://www.linkedin.com/jobs/view/4504374739) y [Argentina](https://www.linkedin.com/jobs/view/4504354799)) | **94** | [4504378551](https://www.linkedin.com/jobs/view/4504378551) |
 | 2 | **AI Governance Lead** | Keyrus | Colombia remoto | **90** | [4480303603](https://www.linkedin.com/jobs/view/4480303603) |
 | 3 | AI Deployment Readiness & Compliance Consultant (Easy Apply) | TP | Colombia remoto | **88** | [4503754485](https://www.linkedin.com/jobs/view/4503754485) |
 | 4 | **Chief Data Officer – Data & AI Governance** | FullStack | Remoto (EE. UU.; verificar LATAM) | **86** | [4488079335](https://www.linkedin.com/jobs/view/4488079335) |
@@ -59,11 +73,11 @@
 | 22 | Lead Data Analyst | EPAM Systems | **Chile remoto** | 62 | [4502170094](https://www.linkedin.com/jobs/view/4502170094) |
 | 23 | Data Architect – Databricks & AI Agents | Lumenalta | **Chile remoto** | 60 | [4504584480](https://www.linkedin.com/jobs/view/4504584480) |
 | 24 | Senior Privacy Counsel (perfil abogado) | Binance | Brasil remoto | 55 | [4504020729](https://www.linkedin.com/jobs/view/4504020729) |
-| 25 | 🆕 **Privacy Manager** | Sezzle | São Paulo remoto (fintech EE. UU.; verificar si acepta LATAM) | **80** | [4487949579](https://www.linkedin.com/jobs/view/4487949579) |
-| 26 | 🆕 Technology Governance and Assurance Analyst | HCLTech | Lima remoto | 70 | [4506107091](https://www.linkedin.com/jobs/view/4506107091) |
-| 27 | 🆕 Senior AI‑Native Consultant | TC1 Labs | Colombia remoto | 66 | [4504021504](https://www.linkedin.com/jobs/view/4504021504) |
+| 25 | **Privacy Manager** | Sezzle | São Paulo remoto (fintech EE. UU.; verificar si acepta LATAM) | **80** | [4487949579](https://www.linkedin.com/jobs/view/4487949579) |
+| 26 | Technology Governance and Assurance Analyst | HCLTech | Lima remoto | 70 | [4506107091](https://www.linkedin.com/jobs/view/4506107091) |
+| 27 | Senior AI‑Native Consultant | TC1 Labs | Colombia remoto | 66 | [4504021504](https://www.linkedin.com/jobs/view/4504021504) |
 
-**Fuera de remoto, pero afín:** 🆕 **Naranja X, Data & AI Governance SR** (Buenos Aires / Córdoba híbrido, fit 84: [BA](https://www.linkedin.com/jobs/view/4504606370) · [Córdoba](https://www.linkedin.com/jobs/view/4504496812)); 🆕 EY GDS, Global DSO Integrated Data Enablement – Assistant Director (Buenos Aires, fit 78: [4503136310](https://www.linkedin.com/jobs/view/4503136310)); 🆕 Coforge, AI Program Manager (CDMX híbrido: [4504305973](https://www.linkedin.com/jobs/view/4504305973)); DirMOD, Especialista en Gobernanza de IA, Buenos Aires presencial ([4504665540](https://www.linkedin.com/jobs/view/4504665540)).
+**Fuera de remoto, pero afín:** **Naranja X, Data & AI Governance SR** (Buenos Aires / Córdoba híbrido, fit 84: [BA](https://www.linkedin.com/jobs/view/4504606370) · [Córdoba](https://www.linkedin.com/jobs/view/4504496812)); EY GDS, Global DSO Integrated Data Enablement – Assistant Director (Buenos Aires, fit 78: [4503136310](https://www.linkedin.com/jobs/view/4503136310)); Coforge, AI Program Manager (CDMX híbrido: [4504305973](https://www.linkedin.com/jobs/view/4504305973)); DirMOD, Especialista en Gobernanza de IA, Buenos Aires presencial ([4504665540](https://www.linkedin.com/jobs/view/4504665540)).
 
 **Brasil (portugués, remoto):**
 - FOURSYS, Especialista GRC de IA: [4503705311](https://www.linkedin.com/jobs/view/4503705311)
@@ -79,7 +93,7 @@
 
 | # | Cargo | Empresa | Modalidad | Fit | Link |
 |---|---|---|---|---|---|
-| 0 | 🆕 **Subgerente de Data, Cliente e IA** (Easy Apply) | Empresa confidencial | Providencia híbrido | **86** | [4503598983](https://www.linkedin.com/jobs/view/4503598983) |
+| 0 | **Subgerente de Data, Cliente e IA** (Easy Apply) | Empresa confidencial | Providencia híbrido | **86** | [4503598983](https://www.linkedin.com/jobs/view/4503598983) |
 | 1 | **Principal Consultant · Governance, Presales & Consulting** | CONKORD | Las Condes híbrido | **84** | [4504583993](https://www.linkedin.com/jobs/view/4504583993) |
 | 2 | Jefe de Grupo Datos, Eficiencia y Analítica Avanzada | Banco Central de Chile | Santiago híbrido | 85 | [4503992237](https://www.linkedin.com/jobs/view/4503992237) |
 | 3 | Gestor Protección de Datos (reemplazo pre/postnatal) | Banco Bci | Las Condes | 78 | [4503740060](https://www.linkedin.com/jobs/view/4503740060) |
@@ -88,7 +102,7 @@
 | 6 | Head of Data | Patria Investments | Las Condes (presencial) | 70 | [4489115075](https://www.linkedin.com/jobs/view/4489115075) |
 | 7 | Jefe(a) de Analítica de Datos Distribución – Blue Express | COPEC | Pudahuel híbrido | 62 | [4503572250](https://www.linkedin.com/jobs/view/4503572250) |
 | 8 | Auditor TI (Easy Apply) | AFC Chile | Santiago híbrido | 58 | [4501476791](https://www.linkedin.com/jobs/view/4501476791) |
-| 9 | 🆕 Ingeniero de Gobierno de Datos y Analítica (Easy Apply) | AGUNSA | Las Condes presencial | 62 | [4505941538](https://www.linkedin.com/jobs/view/4505941538) |
+| 9 | Ingeniero de Gobierno de Datos y Analítica (Easy Apply) | AGUNSA | Las Condes presencial | 62 | [4505941538](https://www.linkedin.com/jobs/view/4505941538) |
 | 10 | Senior Manager – Gen AI & Data (reaparece) | EY | Santiago | 78 | [4493841241](https://www.linkedin.com/jobs/view/4493841241) |
 
 ---
@@ -103,8 +117,8 @@
 | 4 | Docente Arquitectura TI Contemporáneas | Viña del Mar, diurno | [4505456451](https://www.linkedin.com/jobs/view/4505456451) |
 | 5 | Docente Estadística Inferencial | Puente Alto, diurno | [4505403342](https://www.linkedin.com/jobs/view/4505403342) |
 | 6 | Docente para Ingeniería en Informática (Easy Apply) | Santo Tomás, Concepción | [4503116567](https://www.linkedin.com/jobs/view/4503116567) |
-| 7 | 🆕 **Docente IA Ética y Social** | Duoc UC Concepción, diurno | [4496748536](https://www.linkedin.com/jobs/view/4496748536) |
-| 8 | 🆕 Docente Adjunto(a) Ingeniería Civil en Computación | U. de O'Higgins, Rancagua | [4503837405](https://www.linkedin.com/jobs/view/4503837405) |
+| 7 | **Docente IA Ética y Social** | Duoc UC Concepción, diurno | [4496748536](https://www.linkedin.com/jobs/view/4496748536) |
+| 8 | Docente Adjunto(a) Ingeniería Civil en Computación | U. de O'Higgins, Rancagua | [4503837405](https://www.linkedin.com/jobs/view/4503837405) |
 
 ## D. Docencia: LATAM
 
@@ -118,17 +132,17 @@
 | 6 | Profesor(a) cátedra Ciencia de Datos | U. Autónoma de Bucaramanga | Presencial | [4504165837](https://www.linkedin.com/jobs/view/4504165837) |
 | 7 | Docente Informática Bilingüe: IA, Ciberseguridad y Ciencia de Datos | ProyServ | Bogotá presencial (verificar si es colegio) | [4505677663](https://www.linkedin.com/jobs/view/4505677663) |
 | 8 | Consultor(a) Especialista en IA Empresarial | CECADI | CDMX híbrido | [4505496411](https://www.linkedin.com/jobs/view/4505496411) |
-| 9 | 🆕 Experto en Dirección Estratégica e IA (relator, Easy Apply) | Liderazgo Capacitación & Eventos | Ecuador remoto | [4505999693](https://www.linkedin.com/jobs/view/4505999693) |
+| 9 | Experto en Dirección Estratégica e IA (relator, Easy Apply) | Liderazgo Capacitación & Eventos | Ecuador remoto | [4505999693](https://www.linkedin.com/jobs/view/4505999693) |
 
 ---
 
 ## Prioridad hoy
-1. **Sapindex: AI Governance Specialist** (remoto LATAM/Europa, publicado para Chile). Sigue siendo la #1.
-2. 🆕 **Subgerente de Data, Cliente e IA** (Providencia híbrido, Easy Apply): rol de liderazgo de datos e IA en Chile.
-3. **Keyrus: AI Governance Lead** + Senior Data Strategy Consultant.
-4. 🆕 **Naranja X: Data & AI Governance SR** (Argentina híbrido; verifica si acepta remoto desde Chile).
-5. **BairesDev: AI Governance Analyst (Responsible AI)** y **Addi / 🆕 Sezzle: Privacy Manager**.
-6. **CONKORD: Principal Consultant · Governance** y **Banco Central: Jefe de Grupo Datos**.
-7. 🆕 **Duoc UC: Docente IA Ética y Social** (Concepción): encaja con gobernanza de IA, aunque es presencial.
+1. **Sapindex: AI Governance Specialist** (remoto LATAM/Europa, publicado para Chile; ahora también para Colombia). Sigue siendo la #1.
+2. **Subgerente de Data, Cliente e IA** (Providencia híbrido, Easy Apply).
+3. **Keyrus: AI Governance Lead** y Senior Data Strategy Consultant.
+4. **Naranja X: Data & AI Governance SR** (Argentina híbrido).
+5. **CONKORD: Principal Consultant · Governance** (Las Condes híbrido).
+6. **Addi / Sezzle: Privacy Manager** y **BairesDev: AI Governance Analyst**.
+7. 🆕 **TC1 Labs: Senior AI‑Native Consultant**, ahora publicado para Chile remoto.
 
-_Needle: 5 búsquedas usadas; quedan ~89 de cuota diaria._
+_Needle: 5 búsquedas usadas; quedan 94 de la cuota diaria._
