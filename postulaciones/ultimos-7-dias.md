@@ -146,3 +146,53 @@
 7. 🆕 **TC1 Labs: Senior AI‑Native Consultant**, ahora publicado para Chile remoto.
 
 _Needle: 5 búsquedas usadas; quedan 94 de la cuota diaria._
+
+---
+
+# Ampliación comercial (25-dic-2026, a pedido de Eric)
+Además del empleo dependiente, este bloque reúne consultorías, formación, transformación digital, IA, delivery, agilidad, protección de datos y gobernanza, junto con licitaciones públicas.
+
+## E. Consultoría, transformación digital, IA, delivery y agilidad (LinkedIn)
+
+| # | Cargo / oportunidad | Empresa | Ubicación | Fit | Link |
+|---|---|---|---|---|---|
+| 1 | **Forward Deployed Business Consultant – AI Implementation & Workflow Optimization** | FullStack | Chile remoto (LATAM) | **85** | [4497870046](https://www.linkedin.com/jobs/view/4497870046) |
+| 2 | **Manager – Technology Strategy and Transformation** | EY | Santiago | **82** | [4503828498](https://www.linkedin.com/jobs/view/4503828498) |
+| 3 | **Senior Manager – Cyberseguridad & Tech** | EY | Santiago | **80** | [4487402994](https://www.linkedin.com/jobs/view/4487402994) |
+| 4 | Senior Manager – Technology Consulting | EY | Santiago | 78 | [4487411749](https://www.linkedin.com/jobs/view/4487411749) |
+| 5 | Manager de Consultoría Tecnológica para la Industria Financiera | EY | Santiago | 76 | [4487165924](https://www.linkedin.com/jobs/view/4487165924) |
+| 6 | Senior AI‑Native Consultant | TC1 Labs | Chile remoto | 72 | [4504009917](https://www.linkedin.com/jobs/view/4504009917) |
+| 7 | Service Delivery Leader | Applaudo | Chile remoto | 72 | [4505120793](https://www.linkedin.com/jobs/view/4505120793) |
+| 8 | Coordinador/a SSC – IA, Innovación y Control Interno | Atlas Renewable Energy | Las Condes híbrido | 72 | [4496645175](https://www.linkedin.com/jobs/view/4496645175) |
+| 9 | Data & AI Presales Consultant (Easy Apply) | UST España & Latam | Colombia remoto | 70 | [4495018033](https://www.linkedin.com/jobs/view/4495018033) |
+| 10 | Agile Delivery Manager (Easy Apply) | K‑LAGAN | Argentina remoto | 68 | [4503114110](https://www.linkedin.com/jobs/view/4503114110) |
+| 11 | AI Consultant | Marvik | Uruguay remoto | 66 | [4504304829](https://www.linkedin.com/jobs/view/4504304829) |
+| 12 | Domain Consultant (AI Security) | Palo Alto Networks | São Paulo remoto | 66 | [4487855224](https://www.linkedin.com/jobs/view/4487855224) |
+| 13 | Senior Scrum Master | Applaudo | Chile remoto | 62 | [4505426035](https://www.linkedin.com/jobs/view/4505426035) |
+| 14 | Líder de Transformación de Proyectos | Wood | Santiago presencial | 60 | [4496538429](https://www.linkedin.com/jobs/view/4496538429) |
+
+Descartadas: Forward Deployed Engineer de BairesDev, GenAI Engineer, Tech Lead Java/NestJS y Consultor SAP o Cloud (roles técnicos); Account Executive y Account Developer (ventas); Analista de IA Aplicada de WOM (perfil junior o técnico).
+
+## F. Licitaciones y compras públicas (ChileCompra / Mercado Público)
+⚠️ Hoy la red de esta sesión no tiene acceso a mercadopublico.cl ni a su API, así que estos datos vienen de búsquedas web y **hay que confirmarlos en la ficha** antes de ofertar.
+
+| # | Proceso | Organismo | Tipo | Plazo | Fit GTD | Link |
+|---|---|---|---|---|---|---|
+| 1 | **Soluciones de IA para procesar documentos de compras públicas** (ID 3234-2-RFI26) | ChileCompra | Consulta al mercado (RFI). Se responde con información técnica y económica; posiciona para la futura licitación | **Hasta el 4-ene-2027** | **88** | [ChileCompra](https://www.chilecompra.gob.cl/2026/12/suma-tus-conocimientos-en-la-consulta-al-mercado-sobre-soluciones-de-ia-para-el-procesamiento-de-documentos-de-compras-publicas/) |
+| 2 | **Convenio Marco de Desarrollo y Mantención de Software** (2239-2-LR26). Incluye la categoría "Consultoría en Gobierno de Datos y Protección de Datos" e IA | ChileCompra | Convenio marco | Verificar el estado y la fecha de cierre o adhesión | **85** | [Ficha](https://www.mercadopublico.cl/fichaLicitacion.html?idLicitacion=2239-2-LR26) |
+| 3 | Plataforma Unificada de Ciberseguridad (consulta 90012527) | Banco Central de Chile | Proceso de compra (SIEM/SOAR con IA) | Ofertas el 29‑dic‑2026 | 45 (producto; solo como alianza) | [BCCh](https://www.bcentral.cl/en/content/-/detalle/consultas-al-mercado/plataforma-unificada-ciberseguridad) |
+| 4 | Referencia: Capacitación en protección de datos, gobernanza y cumplimiento (598-16-LE26) | DIPRECA | Licitación pública | Cerrada; sirve para anticipar la recompra en 2027 | 90 (referencia) | [Ficha](https://www.todolicitaciones.cl/licitacion/598-16-LE26/servicio-de-capacitacion-en-proteccion-de-datos-personales-gobernanza-de-datos-y-cumplimiento-normativo) |
+
+**Para Ángel, en Mercado Público:** busca a diario licitaciones y compras ágiles con estas palabras clave: "inteligencia artificial", "protección de datos", "datos personales", "Ley 21.719", "gobierno de datos", "ciberseguridad", "Ley 21.663", "transformación digital", "capacitación" + datos/IA/ciberseguridad y "consultoría" + datos/IA. Prioriza los rubros de servicios profesionales TI y capacitación.
+
+## G. Señales de demanda en publicaciones de LinkedIn
+Revisé unas 40 publicaciones recientes con "buscamos consultor / relator / capacitación" + IA, datos o protección de datos en Chile. **Ninguna era una solicitud directa de servicios** esta semana: eran noticias o contenido. Señales útiles para prospección (no para postular):
+- La DGAC fue destacada por la OEA por su gobernanza de datos y política de neurodatos ([post](https://www.linkedin.com/posts/pida-oea-ugcPost-7539719246235275264-e4xU)). Es un referente para ofrecer servicios al sector público.
+- Chile PotencIA 2026 (Ministerio de Ciencia y Fundación País Digital, 220 postulaciones) ([post](https://www.linkedin.com/posts/los-proyectos-de-ia-que-realmente-escalan-share-7542213330397069312-txht)) es un ecosistema de empresas que necesitan gobernanza de IA.
+
+## Prioridad comercial hoy
+1. **ChileCompra RFI de IA (3234-2-RFI26)**: responder antes del 4‑ene‑2027. GTD/Pharus puede aportar el componente de gobernanza de IA y de datos.
+2. **Convenio Marco 2239-2-LR26**: verificar si sigue abierto para ofertar o adherir en la categoría de gobierno y protección de datos.
+3. **FullStack: Forward Deployed Business Consultant – AI** (Chile remoto).
+4. **EY: Manager Technology Strategy & Transformation** y **Senior Manager Cyberseguridad & Tech**.
+5. **Applaudo: Service Delivery Leader** (Chile remoto).
