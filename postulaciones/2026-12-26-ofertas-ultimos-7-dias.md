@@ -160,3 +160,42 @@ Revisé 40 publicaciones. **Ninguna pide directamente consultores ni relatores.*
 - Needle: 7 búsquedas de empleo y 1 de publicaciones, todas correctas.
 - API de Mercado Público: código 203, "Ticket no válido". Falta el ticket.
 - Búsqueda web de licitaciones: correcta (WebSearch, modo extended).
+
+---
+
+## H. Inteligencia de competencias (línea base, 26‑dic)
+Base: 235 cargos únicos de los reportes del 7 al 26‑dic, más 8 descripciones completas leídas.
+
+- **Penetración de IA:** el 28% de los títulos menciona IA.
+- **Convergencia:** el 39% de los cargos combina 2 o más dominios (por ejemplo, datos + IA, o ciberseguridad + IA).
+- **Familias de rol:**
+
+  | Familia | % de cargos |
+  |---|---|
+  | IA aplicada y adopción | 23% |
+  | Gobierno de datos | 13% |
+  | GRC y compliance | 13% |
+  | Delivery y transformación | 11% |
+  | Docencia y L&D | 11% |
+  | Privacidad | 9% |
+  | Analítica | 8% |
+  | Gobernanza de IA | 5% |
+
+- **Competencias más repetidas en las descripciones:**
+  - formar y capacitar a otros (5/8);
+  - comunicación ejecutiva (5/8);
+  - métricas e impacto (5/8);
+  - inglés avanzado (5/8);
+  - autonomía (4/8).
+- **Competencias emergentes:**
+  - gobernanza de IA por riesgo (AI Act, ISO 42001);
+  - uso práctico de IA generativa con evaluación de salidas;
+  - automatización con n8n o Power Automate y agentes;
+  - caso de valor y ROI de IA;
+  - seguridad de IA y agentes (inyección de prompts, permisos MCP);
+  - datos listos para IA (RAG, calidad automatizada).
+- **Roles nuevos:** Forward Deployed AI Consultant, AI Enablement & Adoption Specialist, AI Security & Compliance.
+- **Chile vs LATAM vs España:**
+  - Chile pide implementar y auditar la Ley 21.719 y datos + IA en banca.
+  - LATAM nearshore pide inglés, SOC 2 y HIPAA, y adopción de IA.
+  - España pide AI Act + RGPD. Desde el 27‑dic hay una búsqueda España en este reporte.
