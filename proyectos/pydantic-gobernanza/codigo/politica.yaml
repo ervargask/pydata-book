@@ -1,0 +1,33 @@
+# Política de privacidad como código (versión de laboratorio, datos sintéticos).
+# Cada campo declara su clasificación; cada finalidad declara qué campos necesita
+# (minimización), su base de licitud y su plazo de retención.
+version: "1.0.0"
+responsable: "Equipo de datos (ejemplo)"
+edad_minima: 18
+paises_permitidos: [CL, PE, CO, MX, AR]
+
+campos:
+  cliente_id: {clasificacion: identificador, tratamiento: seudonimizar}
+  nombre:     {clasificacion: personal,      tratamiento: eliminar}
+  email:      {clasificacion: personal,      tratamiento: seudonimizar}
+  edad:       {clasificacion: personal,      tratamiento: conservar}
+  pais:       {clasificacion: publico,       tratamiento: conservar}
+  rut:        {clasificacion: sensible_id,   tratamiento: eliminar}
+  salud:      {clasificacion: sensible,      tratamiento: eliminar}
+
+finalidades:
+  servicio:
+    base_licitud: contrato
+    campos: [cliente_id, email, edad, pais]
+    retencion_dias: 1825
+    requiere_consentimiento: false
+  marketing:
+    base_licitud: consentimiento
+    campos: [cliente_id, email, pais]
+    retencion_dias: 365
+    requiere_consentimiento: true
+  analitica:
+    base_licitud: interes_legitimo
+    campos: [cliente_id, edad, pais]
+    retencion_dias: 730
+    requiere_consentimiento: false

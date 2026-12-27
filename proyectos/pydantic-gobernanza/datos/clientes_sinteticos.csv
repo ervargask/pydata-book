@@ -1,0 +1,7 @@
+cliente_id,nombre,email,edad,pais,rut,salud,consiente_marketing
+1,Ana Pérez,ana@email.com,34,CL,11.111.111-1,ninguna,true
+2,Pedro Soto,correo-malo,42,CL,22.222.222-2,ninguna,true
+3,Laura Díaz,laura@email.com,-5,AR,33.333.333-3,ninguna,true
+4,Tomás Ruiz,tomas@email.com,17,CL,44.444.444-4,ninguna,false
+5,Carla Ríos,CARLA@EMAIL.COM,29,pe,55.555.555-5,asma,true
+6,Diego Mora,diego@email.com,25,BR,66.666.666-6,ninguna,true
