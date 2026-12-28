@@ -145,7 +145,12 @@ propones su estructura en PropuestaPolitica. Reglas:
 4. Si dos partes del texto se contradicen, deja el valor vacío y agrega un pendiente
    'contradictoria' citando ambas partes.
 5. Si falta un dato necesario, agrega un pendiente 'ausente'.
-6. Retención en días (12 meses = 365, 24 meses = 730). Países en ISO alfa-2.
+6. Retención en días: 1 año = 365 días (12 meses = 365, 24 meses = 730, 3 años = 1095).
+   Países en ISO alfa-2.
+7. Nombres de campos: usa SOLO las columnas del catálogo que se te entrega.
+8. Clave de cada finalidad: la primera palabra del título de su sección, en minúsculas y sin
+   tildes (p. ej. "Analítica comercial" → analitica).
+9. En `campos` registra solo los campos cuya clasificación el texto declara expresamente.
 Tu propuesta será revisada por una persona; no se activa automáticamente."""
 
 agente_extraccion = Agent(
@@ -166,8 +171,9 @@ def exigir_respaldo(ctx: RunContext[str], salida: PropuestaPolitica) -> Propuest
     return salida
 
 
-def extraer(texto: str, modelo=None) -> PropuestaPolitica:
+def extraer(texto: str, modelo=None, columnas: list[str] | None = None) -> PropuestaPolitica:
+    prompt = (f"Catálogo de columnas: {', '.join(columnas)}\n\n" if columnas else "") + texto
     if modelo is None:
-        return agente_extraccion.run_sync(texto, deps=texto).output
+        return agente_extraccion.run_sync(prompt, deps=texto).output
     with agente_extraccion.override(model=modelo):
-        return agente_extraccion.run_sync(texto, deps=texto).output
+        return agente_extraccion.run_sync(prompt, deps=texto).output

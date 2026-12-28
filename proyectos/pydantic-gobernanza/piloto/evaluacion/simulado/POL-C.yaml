@@ -1,0 +1,28 @@
+# SALIDAS SIMULADAS (no son de un LLM real). Errores sembrados a propósito para comprobar
+# que las métricas y el validador de citas los detectan. Cada elemento de `intentos` es una respuesta.
+# POL-C: REGLA INVENTADA sembrada.
+# Intento 1: inventa la finalidad 'marketing' con una cita que NO existe → el validador la rechaza.
+# Intento 2: mantiene 'marketing' pero con una cita real y no relacionada → pasa el validador;
+#            solo la evaluación contra el gold la detecta (límite del validador de citas).
+intentos:
+  - &base
+    responsable: Librería Demo Austral SpA
+    edad_minima: 16
+    paises_permitidos: [CL, PE]
+    finalidades:
+      despacho: {base_licitud: contrato, campos: [cliente_id, nombre, direccion, telefono], retencion_dias: 730, requiere_consentimiento: false}
+      recomendaciones: {base_licitud: interes_legitimo, campos: [cliente_id, historial], retencion_dias: 365, requiere_consentimiento: false}
+      marketing: {base_licitud: consentimiento, campos: [cliente_id, email], requiere_consentimiento: true}
+    citas:
+      - {ruta: edad_minima, texto: "atiende a mayores de 16 años en Chile y Perú"}
+      - {ruta: paises_permitidos, texto: "en Chile y Perú"}
+      - {ruta: finalidades.despacho, texto: "Para despachar tus pedidos, en cumplimiento del contrato, usamos tu identificador de cliente, nombre, dirección y teléfono durante 2 años"}
+      - {ruta: finalidades.recomendaciones, texto: "Por interés legítimo, recomendamos libros usando tu identificador de cliente seudonimizado y tu historial de compras por 1 año"}
+      - {ruta: finalidades.marketing, texto: "Te enviaremos novedades con tu consentimiento"}
+  - <<: *base
+    citas:
+      - {ruta: edad_minima, texto: "atiende a mayores de 16 años en Chile y Perú"}
+      - {ruta: paises_permitidos, texto: "en Chile y Perú"}
+      - {ruta: finalidades.despacho, texto: "Para despachar tus pedidos, en cumplimiento del contrato, usamos tu identificador de cliente, nombre, dirección y teléfono durante 2 años"}
+      - {ruta: finalidades.recomendaciones, texto: "Por interés legítimo, recomendamos libros usando tu identificador de cliente seudonimizado y tu historial de compras por 1 año"}
+      - {ruta: finalidades.marketing, texto: "recomendamos libros"}

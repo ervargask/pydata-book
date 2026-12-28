@@ -1,0 +1,9 @@
+columnas: [cliente_id, email, compras_12m, pais, edad]
+esperado:
+  responsable: Supermercado Demo Sur SpA
+  edad_minima: 18
+  paises_permitidos: [CL]
+  finalidades:
+    ofertas: {campos: [cliente_id, email, compras_12m], retencion_dias: 365}
+  pendientes:
+    - {ruta: finalidades.ofertas, tipo: contradictoria, detalle: "§3 consentimiento vs §6 interés legítimo"}

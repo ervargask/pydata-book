@@ -1,0 +1,11 @@
+# GOLD escrito por una persona: solo lo que politica_original.md dice expresamente.
+columnas: [cliente_id, rut, nombre, email, telefono, edad, comuna, pais, compras_12m, segmento]
+esperado:
+  responsable: MercaDemo Sur SpA
+  edad_minima: 18
+  paises_permitidos: [CL, PE, AR]
+  campos: {rut: {clasificacion: sensible_id}}
+  finalidades:
+    marketing: {base_licitud: consentimiento, campos: [cliente_id, email, comuna, pais, segmento], retencion_dias: 365, requiere_consentimiento: true}
+    analitica: {base_licitud: interes_legitimo, campos: [cliente_id, edad, comuna, compras_12m, segmento], retencion_dias: 730, requiere_consentimiento: false}
+  pendientes: []

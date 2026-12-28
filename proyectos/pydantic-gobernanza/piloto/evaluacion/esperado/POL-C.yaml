@@ -1,0 +1,9 @@
+columnas: [cliente_id, nombre, email, direccion, telefono, edad, pais, historial]
+esperado:
+  responsable: Librería Demo Austral SpA
+  edad_minima: 16
+  paises_permitidos: [CL, PE]
+  finalidades:
+    despacho: {base_licitud: contrato, campos: [cliente_id, nombre, direccion, telefono], retencion_dias: 730, requiere_consentimiento: false}
+    recomendaciones: {base_licitud: interes_legitimo, campos: [cliente_id, historial], retencion_dias: 365, requiere_consentimiento: false}
+  pendientes: []

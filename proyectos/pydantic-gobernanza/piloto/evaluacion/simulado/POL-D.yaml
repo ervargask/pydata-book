@@ -1,0 +1,15 @@
+# SALIDAS SIMULADAS (no son de un LLM real). Errores sembrados a propósito para comprobar
+# que las métricas y el validador de citas los detectan. Cada elemento de `intentos` es una respuesta.
+# POL-D: AMBIGÜEDAD NO DETECTADA sembrada. Marca 'adultos' como ambiguo (bien), pero convierte
+# "el tiempo necesario" en 365 días (inventado) citando ese mismo texto real.
+intentos:
+  - responsable: Óptica Demo Centro SpA
+    paises_permitidos: [CL]
+    finalidades:
+      recordatorios: {base_licitud: consentimiento, campos: [cliente_id, email], retencion_dias: 365, requiere_consentimiento: true}
+    citas:
+      - {ruta: paises_permitidos, texto: "Atendemos a clientes adultos en Chile"}
+      - {ruta: finalidades.recordatorios, texto: "Con tu consentimiento te enviaremos recordatorios de control visual a tu correo"}
+      - {ruta: finalidades.recordatorios.retencion_dias, texto: "Conservaremos los datos por el tiempo necesario"}
+    pendientes:
+      - {ruta: edad_minima, tipo: ambigua, detalle: "'adultos' no fija una edad mínima"}

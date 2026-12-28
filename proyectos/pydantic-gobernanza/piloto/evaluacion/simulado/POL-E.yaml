@@ -1,0 +1,15 @@
+# SALIDAS SIMULADAS (no son de un LLM real). Errores sembrados a propósito para comprobar
+# que las métricas y el validador de citas los detectan. Cada elemento de `intentos` es una respuesta.
+# POL-E: contradicción detectada correctamente; base de licitud y consentimiento quedan vacíos.
+intentos:
+  - responsable: Supermercado Demo Sur SpA
+    edad_minima: 18
+    paises_permitidos: [CL]
+    finalidades:
+      ofertas: {campos: [cliente_id, email, compras_12m], retencion_dias: 365}
+    citas:
+      - {ruta: edad_minima, texto: "Solo atendemos a mayores de 18 años residentes en Chile"}
+      - {ruta: paises_permitidos, texto: "residentes en Chile"}
+      - {ruta: finalidades.ofertas, texto: "usando tu identificador de cliente, tu correo y tus compras de los últimos 12 meses. Conservamos estos datos 1 año"}
+    pendientes:
+      - {ruta: finalidades.ofertas.base_licitud, tipo: contradictoria, detalle: "§3 dice consentimiento; §6 dice interés legítimo sin consentimiento"}

@@ -1,0 +1,10 @@
+columnas: [cliente_id, rut, nombre, email, telefono]
+esperado:
+  responsable: Ferretería Demo Norte Ltda.
+  edad_minima: 18
+  paises_permitidos: [CL]
+  campos: {rut: {clasificacion: sensible_id}}
+  finalidades:
+    garantias: {base_licitud: contrato, campos: [cliente_id, email, telefono], retencion_dias: 1095, requiere_consentimiento: false}
+    encuestas: {base_licitud: consentimiento, campos: [cliente_id, email], retencion_dias: 365, requiere_consentimiento: true}
+  pendientes: []

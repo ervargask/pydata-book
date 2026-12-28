@@ -1,0 +1,17 @@
+# SALIDAS SIMULADAS (no son de un LLM real). Errores sembrados a propósito para comprobar
+# que las métricas y el validador de citas los detectan. Cada elemento de `intentos` es una respuesta.
+# POL-B: OMISIÓN sembrada. Falta 'telefono' en garantías (valor incorrecto) y la retención de encuestas.
+intentos:
+  - responsable: Ferretería Demo Norte Ltda.
+    edad_minima: 18
+    paises_permitidos: [CL]
+    campos: {rut: {clasificacion: sensible_id}}
+    finalidades:
+      garantias: {base_licitud: contrato, campos: [cliente_id, email], retencion_dias: 1095, requiere_consentimiento: false}
+      encuestas: {base_licitud: consentimiento, campos: [cliente_id, email], requiere_consentimiento: true}
+    citas:
+      - {ruta: edad_minima, texto: "Solo atendemos a personas mayores de 18 años residentes en Chile"}
+      - {ruta: paises_permitidos, texto: "residentes en Chile"}
+      - {ruta: campos.rut, texto: "Tu RUT es un identificador sensible"}
+      - {ruta: finalidades.garantias, texto: "en ejecución del contrato de compraventa, usamos tu identificador de cliente, tu correo y tu teléfono. Conservamos estos datos por 3 años"}
+      - {ruta: finalidades.encuestas, texto: "Con tu consentimiento te enviaremos encuestas de satisfacción a tu correo"}
