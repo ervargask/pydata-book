@@ -1,0 +1,86 @@
+version: 1.1.0
+responsable: MercaDemo Sur SpA
+edad_minima: 18
+paises_permitidos:
+- CL
+- PE
+campos:
+  rut:
+    clasificacion: sensible_id
+    tratamiento: eliminar
+    tipo: texto
+    origen: fuente
+  cliente_id:
+    clasificacion: identificador
+    tratamiento: seudonimizar
+    tipo: entero
+    origen: fuente
+  email:
+    clasificacion: personal
+    tratamiento: seudonimizar
+    tipo: email
+    origen: fuente
+  edad:
+    clasificacion: personal
+    tratamiento: conservar
+    tipo: entero
+    origen: fuente
+  comuna:
+    clasificacion: personal
+    tratamiento: conservar
+    tipo: texto
+    origen: fuente
+  pais:
+    clasificacion: publico
+    tratamiento: conservar
+    tipo: texto
+    origen: fuente
+  compras_12m:
+    clasificacion: personal
+    tratamiento: conservar
+    tipo: entero
+    origen: fuente
+  segmento:
+    clasificacion: personal
+    tratamiento: conservar
+    tipo: texto
+    origen: derivado
+  nombre:
+    clasificacion: personal
+    tratamiento: eliminar
+    tipo: texto
+    origen: fuente
+  telefono:
+    clasificacion: personal
+    tratamiento: eliminar
+    tipo: texto
+    origen: fuente
+  consiente_marketing:
+    clasificacion: personal
+    tratamiento: eliminar
+    tipo: booleano
+    origen: fuente
+finalidades:
+  marketing:
+    base_licitud: consentimiento
+    campos:
+    - cliente_id
+    - email
+    - pais
+    - segmento
+    retencion_dias: 365
+    requiere_consentimiento: true
+    tratamientos:
+      cliente_id: conservar
+      email: conservar
+  analitica:
+    base_licitud: interes_legitimo
+    campos:
+    - cliente_id
+    - edad
+    - comuna
+    - compras_12m
+    - segmento
+    retencion_dias: 730
+    requiere_consentimiento: false
+    tratamientos: {}

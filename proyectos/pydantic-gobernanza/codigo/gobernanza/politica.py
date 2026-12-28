@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Literal
 
 import yaml
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
 
 class Clasificacion(str, Enum):
@@ -64,6 +64,11 @@ class PoliticaPrivacidad(BaseModel):
     paises_permitidos: list[str] = Field(min_length=1)
     campos: dict[str, ReglaCampo]
     finalidades: dict[str, Finalidad]
+
+    @field_validator("paises_permitidos")
+    @classmethod
+    def normalizar_paises(cls, v: list[str]) -> list[str]:
+        return sorted({x.strip().upper() for x in v})  # el orden no es una diferencia de política
 
     def tratamiento(self, campo: str, finalidad: str) -> Tratamiento:
         return self.finalidades[finalidad].tratamientos.get(campo, self.campos[campo].tratamiento)

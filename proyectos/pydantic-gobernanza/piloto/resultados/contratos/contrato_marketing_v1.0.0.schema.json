@@ -1,0 +1,44 @@
+{
+  "properties": {
+    "cliente_id": {
+      "clasificacion": "identificador",
+      "title": "Cliente Id",
+      "tratamiento": "conservar",
+      "type": "integer"
+    },
+    "email": {
+      "clasificacion": "personal",
+      "format": "email",
+      "title": "Email",
+      "tratamiento": "conservar",
+      "type": "string"
+    },
+    "comuna": {
+      "clasificacion": "personal",
+      "title": "Comuna",
+      "tratamiento": "conservar",
+      "type": "string"
+    },
+    "pais": {
+      "clasificacion": "publico",
+      "title": "Pais",
+      "tratamiento": "conservar",
+      "type": "string"
+    },
+    "segmento": {
+      "clasificacion": "personal",
+      "title": "Segmento",
+      "tratamiento": "conservar",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cliente_id",
+    "email",
+    "comuna",
+    "pais",
+    "segmento"
+  ],
+  "title": "Contrato_marketing",
+  "type": "object"
+}

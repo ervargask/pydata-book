@@ -1,0 +1,45 @@
+{
+  "properties": {
+    "cliente_id": {
+      "clasificacion": "identificador",
+      "title": "Cliente Id",
+      "tratamiento": "seudonimizar",
+      "type": "integer"
+    },
+    "edad": {
+      "clasificacion": "personal",
+      "maximum": 120,
+      "minimum": 0,
+      "title": "Edad",
+      "tratamiento": "conservar",
+      "type": "integer"
+    },
+    "comuna": {
+      "clasificacion": "personal",
+      "title": "Comuna",
+      "tratamiento": "conservar",
+      "type": "string"
+    },
+    "compras_12m": {
+      "clasificacion": "personal",
+      "title": "Compras 12M",
+      "tratamiento": "conservar",
+      "type": "integer"
+    },
+    "segmento": {
+      "clasificacion": "personal",
+      "title": "Segmento",
+      "tratamiento": "conservar",
+      "type": "string"
+    }
+  },
+  "required": [
+    "cliente_id",
+    "edad",
+    "comuna",
+    "compras_12m",
+    "segmento"
+  ],
+  "title": "Contrato_analitica",
+  "type": "object"
+}

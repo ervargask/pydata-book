@@ -1,0 +1,18 @@
+# Capa técnica que agrega una PERSONA a la propuesta extraída por IA.
+# No viene del texto legal: son decisiones de ingeniería (tipos, columnas derivadas o de
+# control, tratamiento por finalidad) y la clasificación de los campos que el texto no
+# clasifica expresamente: sin ella, a_politica falla cerrado en vez de inventarla. Queda versionada y visible en el diff de revisión.
+campos:
+  cliente_id:          {clasificacion: identificador, tratamiento: seudonimizar, tipo: entero}
+  email:               {clasificacion: personal, tratamiento: seudonimizar, tipo: email}
+  edad:                {clasificacion: personal, tratamiento: conservar, tipo: entero}
+  comuna:              {clasificacion: personal, tratamiento: conservar}
+  pais:                {clasificacion: publico, tratamiento: conservar}
+  compras_12m:         {clasificacion: personal, tratamiento: conservar, tipo: entero}
+  segmento:            {clasificacion: personal, tratamiento: conservar, origen: derivado}
+  nombre:              {clasificacion: personal, tratamiento: eliminar}
+  telefono:            {clasificacion: personal, tratamiento: eliminar}
+  consiente_marketing: {clasificacion: personal, tratamiento: eliminar, tipo: booleano}
+finalidades:
+  marketing:
+    tratamientos: {cliente_id: conservar, email: conservar}
