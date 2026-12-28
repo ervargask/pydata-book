@@ -1,0 +1,11 @@
+cliente_id,rut,nombre,email,telefono,edad,comuna,pais,compras_12m,consiente_marketing
+101,11.111.111-1,Camila Rojas,camila@demo.cl,+56900000001,34,Providencia,CL,14,true
+102,12.222.222-2,Matías Soto,matias@demo.cl,+56900000002,29,Ñuñoa,CL,3,false
+103,13.333.333-3,Valentina Díaz,VALENTINA@DEMO.CL,+56900000003,41,Valparaíso,cl,22,true
+104,14.444.444-4,Benjamín Muñoz,benja@demo,+56900000004,37,Maipú,CL,5,true
+105,15.555.555-5,Isidora Pérez,isidora@demo.cl,+56900000005,16,La Florida,CL,8,true
+106,16.666.666-6,Joaquín Vera,joaquin@demo.pe,+51900000006,45,Miraflores,PE,11,true
+107,17.777.777-7,Florencia Castro,flor@demo.ar,+54900000007,52,Palermo,AR,2,true
+108,18.888.888-8,Tomás Reyes,tomas@demo.br,+55900000008,31,Copacabana,BR,9,true
+109,19.999.999-9,Antonia Fuentes,antonia@demo.cl,+56900000009,-3,Temuco,CL,1,true
+110,20.000.000-0,Diego Morales,diego@demo.cl,+56900000010,63,Concepción,CL,17,false
