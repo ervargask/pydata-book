@@ -1,0 +1,30 @@
+# YAML de REFERENCIA escrito por una persona a partir de politica_original.md.
+# Es el "gold" contra el que se evalúa la extracción asistida por IA.
+version: "1.0.0"
+responsable: "MercaDemo Sur SpA — Área de Datos"
+edad_minima: 18
+paises_permitidos: [CL, PE, AR]
+campos:
+  cliente_id:          {clasificacion: identificador, tratamiento: seudonimizar, tipo: entero}
+  rut:                 {clasificacion: sensible_id,   tratamiento: eliminar}
+  nombre:              {clasificacion: personal,      tratamiento: eliminar}
+  email:               {clasificacion: personal,      tratamiento: seudonimizar, tipo: email}
+  telefono:            {clasificacion: personal,      tratamiento: eliminar}
+  edad:                {clasificacion: personal,      tratamiento: conservar,    tipo: entero}
+  comuna:              {clasificacion: personal,      tratamiento: conservar}
+  pais:                {clasificacion: publico,       tratamiento: conservar}
+  compras_12m:         {clasificacion: personal,      tratamiento: conservar,    tipo: entero}
+  segmento:            {clasificacion: personal,      tratamiento: conservar,    origen: derivado}
+  consiente_marketing: {clasificacion: personal,      tratamiento: eliminar,     tipo: booleano}
+finalidades:
+  marketing:
+    base_licitud: consentimiento
+    campos: [cliente_id, email, comuna, pais, segmento]
+    retencion_dias: 365
+    requiere_consentimiento: true
+    tratamientos: {cliente_id: conservar, email: conservar}
+  analitica:
+    base_licitud: interes_legitimo
+    campos: [cliente_id, edad, comuna, compras_12m, segmento]
+    retencion_dias: 730
+    requiere_consentimiento: false

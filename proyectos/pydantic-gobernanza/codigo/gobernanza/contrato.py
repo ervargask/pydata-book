@@ -70,22 +70,26 @@ def _motivos(e: ValidationError) -> list[str]:
     return [f"{err['loc'][0]}: {err['msg']}" for err in e.errors()]
 
 
-def evaluar_registro(fila: dict, politica: PoliticaPrivacidad, finalidad: str | None) -> tuple[dict | None, list[str]]:
+def evaluar_registro(fila: dict, politica: PoliticaPrivacidad, finalidad: str | None,
+                     completo: dict | None = None) -> tuple[dict | None, list[str]]:
     """Devuelve (registro proyectado o None, motivos de rechazo).
 
     Orden: elegibilidad (registro completo) → consentimiento → contrato de la finalidad.
+    `completo` es el registro antes de que la etapa descartara columnas: la elegibilidad
+    y el consentimiento se evalúan sobre él; el contrato, sobre `fila`.
     Con finalidad=None solo se evalúa elegibilidad.
     """
     ctx = {"politica": politica}
+    base = {**(completo or {}), **fila}
     motivos: list[str] = []
     try:
-        construir_elegibilidad(politica).model_validate(fila, context=ctx)
+        construir_elegibilidad(politica).model_validate(base, context=ctx)
     except ValidationError as e:
         motivos += _motivos(e)
     if finalidad is None:
         return (None if motivos else dict(fila)), motivos
     fin = politica.finalidades[finalidad]
-    if fin.requiere_consentimiento and str(fila.get(f"consiente_{finalidad}", "")).lower() != "true":
+    if fin.requiere_consentimiento and str(base.get(f"consiente_{finalidad}", "")).lower() != "true":
         motivos.append(f"consentimiento: sin consentimiento para '{finalidad}'")
     try:
         registro = construir_contrato(politica, finalidad).model_validate(fila, context=ctx).model_dump(mode="json")
