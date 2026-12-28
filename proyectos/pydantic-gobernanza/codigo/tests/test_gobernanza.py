@@ -39,7 +39,7 @@ def test_contrato_minimiza_y_documenta_clasificacion():
 
 
 # --- 3. El pipeline decide por finalidad -----------------------------------
-@pytest.mark.parametrize("finalidad,validos,rechazados", [("servicio", 2, 4), ("marketing", 3, 3), ("analitica", 3, 3)])
+@pytest.mark.parametrize("finalidad,validos,rechazados", [("servicio", 2, 4), ("marketing", 2, 4), ("analitica", 3, 3)])
 def test_conteos_por_finalidad(finalidad, validos, rechazados):
     r = ejecutar(DF, POL, finalidad)
     assert (len(r.validos), len(r.rechazados)) == (validos, rechazados)
@@ -51,11 +51,20 @@ def test_sin_datos_sensibles_ni_identidad_en_claro():
     assert not r.validos["email"].str.contains("@").any()
 
 
-def test_hallazgo_minimizacion_vs_control():
-    # Laura (edad -5) pasa en 'marketing' porque 'edad' no es campo de esa finalidad:
-    # un control que depende de un campo no minimizado deja de aplicarse.
+def test_h3_corregido_elegibilidad_antes_de_minimizar():
+    # H3 corregido: Laura (edad -5) era válida en 'marketing' porque 'edad' no es campo
+    # de esa finalidad. Ahora la elegibilidad se valida sobre el registro completo.
     r = ejecutar(DF, POL, "marketing")
-    assert 3 not in set(r.rechazados["cliente_id"])
+    assert 3 in set(r.rechazados["cliente_id"])
+    assert "edad" not in r.validos.columns  # y la minimización se mantiene
+
+
+def test_tratamiento_por_finalidad():
+    data = POL.model_dump(mode="json")
+    data["finalidades"]["marketing"]["tratamientos"] = {"email": "conservar"}
+    pol = PoliticaPrivacidad.model_validate(data)
+    assert ejecutar(DF, pol, "marketing").validos["email"].str.contains("@").all()
+    assert not ejecutar(DF, pol, "servicio").validos["email"].str.contains("@").any()
 
 
 def test_evidencia_duckdb():

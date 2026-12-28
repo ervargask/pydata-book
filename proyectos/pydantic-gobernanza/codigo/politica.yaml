@@ -7,10 +7,10 @@ edad_minima: 18
 paises_permitidos: [CL, PE, CO, MX, AR]
 
 campos:
-  cliente_id: {clasificacion: identificador, tratamiento: seudonimizar}
+  cliente_id: {clasificacion: identificador, tratamiento: seudonimizar, tipo: entero}
   nombre:     {clasificacion: personal,      tratamiento: eliminar}
-  email:      {clasificacion: personal,      tratamiento: seudonimizar}
-  edad:       {clasificacion: personal,      tratamiento: conservar}
+  email:      {clasificacion: personal,      tratamiento: seudonimizar, tipo: email}
+  edad:       {clasificacion: personal,      tratamiento: conservar, tipo: entero}
   pais:       {clasificacion: publico,       tratamiento: conservar}
   rut:        {clasificacion: sensible_id,   tratamiento: eliminar}
   salud:      {clasificacion: sensible,      tratamiento: eliminar}

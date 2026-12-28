@@ -1,27 +1,37 @@
-"""Pipeline gobernado: validar → minimizar → seudonimizar → evidenciar.
-
-Cada ejecución deja evidencia en DuckDB: run_id, versión de la política,
-finalidad, conteos y cada rechazo con su motivo.
-"""
+"""Pipeline gobernado: elegibilidad → contrato → minimizar/seudonimizar → evidencia."""
 from __future__ import annotations
 
 import hashlib
+import hmac
+import os
 import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 
 import duckdb
 import pandas as pd
-from pydantic import ValidationError
 
-from .contrato import construir_contrato
+from .contrato import evaluar_registro
 from .politica import PoliticaPrivacidad
 
+CLAVE_DEMO = "clave-de-laboratorio-no-usar-en-produccion"
 
-def seudonimizar(valor: object, sal: str) -> str:
-    # Seudonimización con sal (HMAC simplificado para el laboratorio).
-    # En producción: HMAC con clave en un gestor de secretos y rotación.
-    return hashlib.sha256(f"{sal}:{valor}".encode()).hexdigest()[:16]
+
+def seudonimizar(valor: object, clave: str | None = None) -> str:
+    # HMAC-SHA256 con clave. En producción la clave viene de un gestor de secretos.
+    clave = clave or os.environ.get("GOBERNANZA_CLAVE_SEUDONIMO", CLAVE_DEMO)
+    return hmac.new(clave.encode(), str(valor).encode(), hashlib.sha256).hexdigest()[:16]
+
+
+def aplicar_tratamientos(registro: dict, politica: PoliticaPrivacidad, finalidad: str) -> dict:
+    salida = {}
+    for c, v in registro.items():
+        t = politica.tratamiento(c, finalidad)
+        if t == "conservar":
+            salida[c] = v
+        elif t == "seudonimizar":
+            salida[c] = seudonimizar(v)
+    return salida
 
 
 @dataclass
@@ -39,31 +49,16 @@ class Resultado:
                 "validos": len(self.validos), "rechazados": len(self.rechazados), "ts_utc": self.ts_utc}
 
 
-def ejecutar(df: pd.DataFrame, politica: PoliticaPrivacidad, finalidad: str, sal: str = "sal-de-laboratorio") -> Resultado:
+def ejecutar(df: pd.DataFrame, politica: PoliticaPrivacidad, finalidad: str) -> Resultado:
     if finalidad not in politica.finalidades:
         raise ValueError(f"finalidad '{finalidad}' no declarada en la política")
-    fin = politica.finalidades[finalidad]
-    Contrato = construir_contrato(politica, finalidad)
     validos, rechazados = [], []
     for fila in df.to_dict(orient="records"):
-        motivos: list[str] = []
-        if fin.requiere_consentimiento and not bool(fila.get(f"consiente_{finalidad}", False)):
-            motivos.append(f"sin consentimiento para '{finalidad}'")
-        try:
-            registro = Contrato.model_validate(fila, context={"politica": politica}).model_dump(mode="json")
-        except ValidationError as e:
-            motivos += [f"{err['loc'][0]}: {err['msg']}" for err in e.errors()]
-            registro = None
+        registro, motivos = evaluar_registro(fila, politica, finalidad)
         if motivos:
             rechazados.append({"cliente_id": fila.get("cliente_id"), "motivo": "; ".join(motivos)})
-            continue
-        for c, v in list(registro.items()):
-            trat = politica.campos[c].tratamiento
-            if trat == "seudonimizar":
-                registro[c] = seudonimizar(v, sal)
-            elif trat == "eliminar":
-                registro.pop(c)
-        validos.append(registro)
+        else:
+            validos.append(aplicar_tratamientos(registro, politica, finalidad))
     return Resultado(run_id=str(uuid.uuid4()), finalidad=finalidad, version_politica=politica.version,
                      validos=pd.DataFrame(validos), rechazados=pd.DataFrame(rechazados, columns=["cliente_id", "motivo"]))
 
