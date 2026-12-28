@@ -27,6 +27,18 @@ flowchart LR
     H --> L[auditoría]
 ```
 
+## Piloto: pipeline legado gobernado sin reescribirlo
+
+`piloto/` es el caso demostrativo: MercaDemo Sur SpA, retail **ficticio** con datos sintéticos. Incluye:
+- extracción asistida de la política en texto a YAML, con citas obligatorias;
+- aprobación humana antes de activar, con registro versionado;
+- un gate no invasivo con modos observar y bloquear;
+- evidencia en DuckDB sin datos personales;
+- un cambio de política que altera el comportamiento sin tocar código;
+- la evaluación del agente con `pydantic-evals`.
+
+Ver [`piloto/README.md`](piloto/README.md) y [`piloto/resultados/RESULTADOS.md`](piloto/resultados/RESULTADOS.md).
+
 ## Cómo correrlo
 
 ```bash
@@ -57,7 +69,10 @@ El demo **no necesita API key**. El "LLM" es un guion hecho con `FunctionModel`,
 | `codigo/gobernanza/pipeline.py` | Validar, minimizar, seudonimizar y dejar evidencia en DuckDB con `run_id` y versión de la política. |
 | `codigo/gobernanza/agente.py` | Agente con `deps_type`, tools pequeñas, salida `PropuestaCambio` y `aplicar_cambio(requires_approval=True)`. |
 | `codigo/gobernanza/demo.py` | El ciclo completo: solicitud, simulación, pausa (`DeferredToolRequests`), decisión humana, aplicación y auditoría. |
-| `codigo/tests/` | 11 pruebas: política, contrato, conteos por finalidad, ausencia de PII en claro, DuckDB, y agente aprobado y denegado. |
+| `codigo/gobernanza/registro.py` | Registro versionado: versiones inmutables y aprobación humana atada a la huella SHA-256. |
+| `codigo/gobernanza/gate.py` | Gate no invasivo (`@gobernado`), con modos observar y bloquear, y evidencia sin datos personales. |
+| `codigo/gobernanza/extraccion.py` | Agente de extracción: propuesta con citas literales, pendientes y conversión que falla cerrado. |
+| `codigo/tests/` | 20 pruebas del núcleo (más 9 en `piloto/tests/`). |
 | `investigacion/hallazgos.md` | Hallazgos con fuente, preguntas abiertas y próximos experimentos. |
 
 Resultados esperados con `datos/clientes_sinteticos.csv` (6 filas, todas ficticias):
@@ -65,7 +80,7 @@ Resultados esperados con `datos/clientes_sinteticos.csv` (6 filas, todas fictici
 | Finalidad | Válidos | Rechazados |
 |---|---|---|
 | servicio | 2 | 4 |
-| marketing | 3 | 3 |
+| marketing | 2 | 4 |
 | analitica | 3 | 3 |
 
 ## Versiones verificadas (27-12-2026, PyPI)
@@ -74,6 +89,7 @@ Resultados esperados con `datos/clientes_sinteticos.csv` (6 filas, todas fictici
 - `pydantic-ai-slim` 2.84.0
 - `duckdb` 2.0.1
 - `pandas` 3.1.2
+- `pydantic-evals` 2.84.0
 - Python 3.13
 
 Para no depender de Pydantic AI 2.x en clase, `requirements.txt` fija estas versiones.

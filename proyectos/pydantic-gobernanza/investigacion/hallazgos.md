@@ -36,7 +36,7 @@ El error aparece **al cargar la política**, no al procesar datos.
 
 **Evidencia:** `contrato.py` y `test_contrato_minimiza_y_documenta_clasificacion`.
 
-## H3. Tensión real: la minimización puede apagar un control
+## H3. Tensión real: la minimización puede apagar un control — **CORREGIDO en el piloto (paso 2)**
 
 **Qué:** En la finalidad `marketing`, el campo `edad` no está entre los campos mínimos, así que la regla `edad >= edad_minima` **no se ejecuta**. Laura (edad −5) pasa como válida en marketing y es rechazada en servicio y analítica.
 
@@ -51,6 +51,8 @@ El error aparece **al cargar la política**, no al procesar datos.
 - `Proyeccion[finalidad]`, que minimiza.
 
 Al hacerlo, el test cambiará y lo actualizaremos en el mismo cambio.
+
+**Estado (28-12-2026):** corregido. `evaluar_registro` valida la elegibilidad sobre el registro completo antes de proyectar. El test se reemplazó por `test_h3_corregido_elegibilidad_antes_de_minimizar`, y marketing pasó de 3/3 a 2/4.
 
 ## H4. El patrón del taller ya existe como API: `requires_approval` y `DeferredToolRequests`
 
@@ -127,6 +129,38 @@ Están documentadas pero **[No confirmado en este proyecto]**. Falta un experime
 
 ---
 
+## H10. El tratamiento depende de la finalidad, no solo del campo
+
+**Qué:** Marketing necesita el correo real para enviar la campaña; analítica no debe verlo. Un tratamiento único por campo obliga a elegir entre dejar marketing inútil o exponer el correo a analítica.
+
+**Solución:** `Finalidad.tratamientos` sobrescribe el tratamiento del campo para esa finalidad. La regla de coherencia ("lo sensible nunca en claro") se evalúa sobre el tratamiento efectivo.
+
+**Evidencia:** `test_tratamiento_por_finalidad`.
+
+## H11. En integración, el gate debe mirar la entrada de la etapa
+
+**Qué:** La exportación legada a marketing descarta `edad` y `consiente_marketing`. Un gate que mira solo la salida no podría aplicar ni la edad mínima ni el consentimiento: es H3 otra vez, ahora en la integración.
+
+**Solución:** el gate empareja cada fila de salida con su fila de entrada por `cliente_id`. La elegibilidad y el consentimiento se evalúan sobre la entrada, y el contrato sobre la salida.
+
+**Evidencia:** `piloto/tests/test_gate.py::test_h3_en_integracion_el_gate_ve_la_entrada_de_la_etapa`.
+
+## H12. Las citas obligatorias detectan citas falsas, no reglas inventadas
+
+**Qué:** El validador de salida rechaza una cita que no existe en el documento, y el modelo reintenta (POL-C, intento 1). Pero una regla inventada con una cita **real y no relacionada** pasa (POL-C, intento 2). Lo mismo ocurre con "el tiempo necesario" convertido en 365 días (POL-D).
+
+Solo la evaluación contra un gold y la revisión humana detectan esos casos.
+
+**Evidencia:** `piloto/tests/test_evaluacion.py`; `piloto/resultados/RESULTADOS.md`, sección de evaluación.
+
+## H13. Ni la IA ni la conversión rellenan lo que el texto no dice
+
+**Qué:** La política de MercaDemo solo clasifica expresamente el RUT. Al convertir la propuesta en política, `a_politica` **falla** si los campos usados por una finalidad no tienen clasificación. Esa clasificación tiene que aportarla una persona en el complemento técnico, que queda versionado y visible.
+
+Lo mismo vale para los pendientes: una propuesta ambigua o contradictoria no puede activarse.
+
+**Evidencia:** `piloto/politica/complemento_tecnico.yaml`; `test_pendientes_impiden_convertir_en_politica`.
+
 ## Preguntas abiertas
 
 1. ¿Cómo se **levanta** una política escrita en lenguaje natural (PDF o web) hacia `politica.yaml`? Hipótesis:
@@ -147,8 +181,8 @@ Están documentadas pero **[No confirmado en este proyecto]**. Falta un experime
 
 | # | Experimento | Se acepta si… |
 |---|---|---|
-| E1 | Separar elegibilidad de proyección (H3). | Laura es rechazada en las tres finalidades y el test de H3 se actualiza en el mismo commit. |
+| E1 ✔ | Separar elegibilidad de proyección (H3). Hecho en el piloto. | Laura es rechazada en las tres finalidades y el test de H3 se actualiza en el mismo commit. |
 | E2 | `ApprovalRequired` condicional (H4). | Un cambio de retención se aplica sin pausa y un cambio de `edad_minima` pausa; hay un test para cada caso. |
 | E3 | Auditoría por hooks (H9). | Las tools ya no llaman `auditar()` y la auditoría registra los mismos eventos. |
-| E4 | Extraer una política desde texto (pregunta 1). | Con 3 políticas sintéticas, más de 90 % de campos correctos medido con `pydantic-evals`. |
+| E4 ◐ | Extraer una política desde texto (pregunta 1). Instrumentado en el piloto; falta la corrida con un LLM real. | Con 3 políticas sintéticas, más de 90 % de campos correctos medido con `pydantic-evals`. |
 | E5 | Job de retención (pregunta 2). | Los registros vencidos se eliminan y queda evidencia en DuckDB. |
